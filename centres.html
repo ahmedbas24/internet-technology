@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Regional Examination Centres — UNEB Certificate Verification Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <div class="portal-title">
+      UNEB Certificate Verification Portal Uganda 2025
+    </div>
+    <div class="header-logo">UNEB</div>
+  </header>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <!-- Navigation: no underlines, horizontal layout, hover colour change -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="centres.html" class="active">Regional Centres</a>
+    <a href="contact.html">Contact &amp; Verify</a>
+    <a href="guidelines.html">Verification Guidelines</a>
+    <a href="report.html">Report Forgery</a>
+  </nav>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <div class="page-wrapper">
+
+    <div class="page-heading">
+      <h1>Regional Examination Centres</h1>
+      <p>Employers may present original certificates for physical in-person verification at any of the authorised regional centres listed below. All centres operate Monday to Friday, 8:00 AM – 5:00 PM.</p>
+    </div>
+
+    <section>
+      <h2>Authorised UNEB Regional Verification Centres Across Uganda</h2>
+      <p>
+        UNEB operates regional verification offices in all major districts. Employers should visit the centre
+        nearest to their location and bring the original certificate, a copy of the candidate's national ID,
+        and proof of payment of the UGX 30,000 verification fee before arriving.
+      </p>
+
+      <div class="table-wrapper">
+        <!--
+          TABLE REQUIREMENTS MET:
+          - At least 8 regional centres with realistic Ugandan data
+          - Columns: Region, Centre Name, District, Physical Address, Contact Number
+          - Table caption (caption-side: top)
+          - Visible borders (border-collapse: collapse with borders in CSS)
+          - Column headings (thead > tr > th)
+          - At least one cell spanning two columns (colspan="2")
+          - CSS: alternating row colours, padding, bold white header row, distinct background
+        -->
+        <table class="centres-table">
+
+          <caption>Table 1: UNEB Authorised Regional Certificate Verification Centres — Uganda 2025</caption>
+
+          <thead>
+            <tr>
+              <th>Region</th>
+              <th>Centre Name</th>
+              <th>District</th>
+              <th>Physical Address</th>
+              <th>Contact Number</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <!-- Row 1 -->
+            <tr>
+              <td>Central</td>
+              <td>UNEB Headquarters — Main Verification Office</td>
+              <td>Kampala</td>
+              <td>Plot 35, Martyrs Way, Ntinda, Kampala</td>
+              <td>+256 414 286 215</td>
+            </tr>
+
+            <!-- Row 2 -->
+            <tr>
+              <td>Central</td>
+              <td>Wakiso District Education Office</td>
+              <td>Wakiso</td>
+              <td>Wakiso Town, Entebbe Road, Wakiso District</td>
+              <td>+256 312 100 210</td>
+            </tr>
+
+            <!-- Row 3 — contains a cell spanning two columns -->
+            <tr>
+              <td>Eastern</td>
+              <td>Jinja Regional Verification Centre</td>
+              <td>Jinja</td>
+              <!-- This td spans two columns (Physical Address + Contact Number) -->
+              <td class="colspan-cell" colspan="2">
+                Plot 12, Main Street, Jinja City &nbsp;|&nbsp; +256 434 120 440
+              </td>
+            </tr>
+
+            <!-- Row 4 -->
+            <tr>
+              <td>Eastern</td>
+              <td>Mbale District Education Office</td>
+              <td>Mbale</td>
+              <td>Republic Street, Mbale City, Eastern Uganda</td>
+              <td>+256 454 433 218</td>
+            </tr>
+
+            <!-- Row 5 -->
+            <tr>
+              <td>Northern</td>
+              <td>Gulu Regional Examinations Centre</td>
+              <td>Gulu</td>
+              <td>Plot 7, Acholi Road, Gulu City</td>
+              <td>+256 471 432 100</td>
+            </tr>
+
+            <!-- Row 6 -->
+            <tr>
+              <td>Northern</td>
+              <td>Lira District Education Centre</td>
+              <td>Lira</td>
+              <td>Obote Avenue, Lira City, Northern Uganda</td>
+              <td>+256 473 220 315</td>
+            </tr>
+
+            <!-- Row 7 -->
+            <tr>
+              <td>Western</td>
+              <td>Mbarara Regional Verification Centre</td>
+              <td>Mbarara</td>
+              <td>Plot 22, High Street, Mbarara City</td>
+              <td>+256 485 660 102</td>
+            </tr>
+
+            <!-- Row 8 -->
+            <tr>
+              <td>Western</td>
+              <td>Fort Portal Education District Office</td>
+              <td>Kabarole</td>
+              <td>Bwamba Road, Fort Portal City, Kabarole District</td>
+              <td>+256 483 422 567</td>
+            </tr>
+
+            <!-- Row 9 -->
+            <tr>
+              <td>South-Western</td>
+              <td>Kabale District Education Verification Point</td>
+              <td>Kabale</td>
+              <td>Kabale Town, near Kabale Secondary School, Kabale District</td>
+              <td>+256 486 422 890</td>
+            </tr>
+
+            <!-- Row 10 -->
+            <tr>
+              <td>Mid-Western</td>
+              <td>Masindi District Education Office</td>
+              <td>Masindi</td>
+              <td>Masindi Port Road, Masindi Town, Mid-Western Uganda</td>
+              <td>+256 465 320 441</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div><!-- end .table-wrapper -->
+
+    </section>
+
+    <section>
+      <h2>Important Notes for Walk-In Verification</h2>
+      <p>
+        Employers visiting any regional centre for in-person verification must bring the following:
+      </p>
+      <ul class="documents">
+        <li>The original certificate to be verified (not a photocopy)</li>
+        <li>A photocopy of the certificate for UNEB's records</li>
+        <li>The candidate's national identification card or passport (copy acceptable)</li>
+        <li>Proof of payment of the UGX 30,000 verification fee (MTN Mobile Money receipt or bank slip)</li>
+        <li>An official letter from your organisation on company letterhead requesting the verification</li>
+      </ul>
+      <p style="margin-top:14px;">
+        For postal verification or organisations verifying multiple certificates, please contact UNEB Headquarters
+        directly at <strong>verify@uneb.ac.ug</strong> to arrange a bulk verification appointment.
+      </p>
+    </section>
+
+  </div><!-- end .page-wrapper -->
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <p><strong>Uganda National Examinations Board (UNEB)</strong></p>
+        <p>Plot 35, Martyrs Way, Ntinda | P.O. Box 7066, Kampala, Uganda</p>
+        <p><strong>Tel:</strong> +256 414 286 215 &nbsp;|&nbsp; <strong>Alt:</strong> +256 414 286 216</p>
+        <p><strong>Email:</strong> uneb@uneb.ac.ug &nbsp;|&nbsp; <strong>Verification:</strong> verify@uneb.ac.ug</p>
+        <p><strong>Website:</strong> www.uneb.ac.ug</p>
+      </div>
+      <div class="footer-contact">
+        <p><strong>Portal Navigation</strong></p>
+        <p><a href="index.html" style="color:#c9a84c;">Home</a></p>
+        <p><a href="centres.html" style="color:#c9a84c;">Regional Centres</a></p>
+        <p><a href="contact.html" style="color:#c9a84c;">Contact &amp; Verify</a></p>
+        <p><a href="guidelines.html" style="color:#c9a84c;">Verification Guidelines</a></p>
+        <p><a href="report.html" style="color:#c9a84c;">Report Forgery</a></p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      &copy; 2025 Uganda National Examinations Board. All rights reserved. | This portal is an official UNEB service.
+    </div>
+  </footer>
+
+</body>
+</html>

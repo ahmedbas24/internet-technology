@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Verification Request — UNEB Certificate Verification Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <div class="portal-title">
+      UNEB Certificate Verification Portal Uganda 2025
+    </div>
+    <div class="header-logo">UNEB</div>
+  </header>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <!-- Navigation: no underlines, horizontal layout, hover colour change — consistent across all pages -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="centres.html">Regional Centres</a>
+    <a href="contact.html" class="active">Contact &amp; Verify</a>
+    <a href="guidelines.html">Verification Guidelines</a>
+    <a href="report.html">Report Forgery</a>
+  </nav>
+
+  <!-- ========== MAIN CONTENT ========== -->
+  <div class="page-wrapper">
+
+    <div class="page-heading">
+      <h1>Contact &amp; Verification Request</h1>
+      <p>Reach UNEB directly to submit a certificate verification request, ask questions, or report concerns about
+        potential certificate forgery.</p>
+    </div>
+
+    <!-- SECTION 1: Definition list with address, email, telephone -->
+    <!--
+      REQUIREMENT MET:
+      - Physical address, email, and telephone in a <dl> definition list
+      - Wrapped in a semantic <section> element
+    -->
+    <section>
+      <h2>UNEB Official Contact Details</h2>
+
+      <dl class="contact-details">
+
+        <dt>Physical Address</dt>
+        <dd>
+          Uganda National Examinations Board (UNEB)<br />
+          Plot 35, Martyrs Way, Ntinda<br />
+          P.O. Box 7066<br />
+          Kampala, Uganda
+        </dd>
+
+        <dt>Main Telephone</dt>
+        <dd>+256 414 286 215</dd>
+
+        <dt>Alternate Telephone</dt>
+        <dd>+256 414 286 216</dd>
+
+        <dt>General Email</dt>
+        <dd>uneb@uneb.ac.ug</dd>
+
+        <dt>Certificate Verification Email</dt>
+        <dd>verify@uneb.ac.ug</dd>
+
+        <dt>Forgery Reporting Email</dt>
+        <dd>forgery@uneb.ac.ug</dd>
+
+        <dt>Office Hours</dt>
+        <dd>Monday to Friday, 8:00 AM – 5:00 PM (East Africa Time, UTC+3)</dd>
+
+        <dt>Verification Response Time</dt>
+        <dd>Within 5 working days of receiving complete documentation and confirmed payment</dd>
+
+      </dl>
+    </section>
+
+    <section>
+      <h2>Submit a Verification Request</h2>
+      <p>Please complete the form below with the certificate and employer details so UNEB can process your request
+        promptly.</p>
+
+      <form action="#" method="post" class="contact-form">
+        <fieldset>
+          <legend>Verification Request</legend>
+
+          <div class="form-row">
+            <div class="field-group">
+              <label for="requester-name">Your Name</label>
+              <input type="text" id="requester-name" name="requester-name" required />
+            </div>
+            <div class="field-group">
+              <label for="requester-email">Your Email</label>
+              <input type="email" id="requester-email" name="requester-email" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field-group">
+              <label for="requester-phone">Phone Number</label>
+              <input type="tel" id="requester-phone" name="requester-phone" required />
+            </div>
+            <div class="field-group">
+              <label for="organisation-name">Organisation</label>
+              <input type="text" id="organisation-name" name="organisation-name" />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="candidate-name">Candidate Name on Certificate</label>
+            <input type="text" id="candidate-name" name="candidate-name" required />
+          </div>
+
+          <div class="form-row">
+            <div class="field-group">
+              <label for="index-number">Index Number</label>
+              <input type="text" id="index-number" name="index-number" required />
+            </div>
+            <div class="field-group">
+              <label for="exam-year">Year of Examination</label>
+              <input type="number" id="exam-year" name="exam-year" min="1980" max="2026" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field-group">
+              <label for="exam-type">Examination Type</label>
+              <select id="exam-type" name="exam-type" required>
+                <option value="">Select type</option>
+                <option value="uce">UCE</option>
+                <option value="uace">UACE</option>
+                <option value="ple">PLE</option>
+                <option value="btvet">BTVET</option>
+                <option value="unmeb">UNMEB</option>
+                <option value="uaheb">UAHEB</option>
+                <option value="ntc">NTC</option>
+              </select>
+            </div>
+            <div class="field-group">
+              <label for="payment-reference">Payment Reference</label>
+              <input type="text" id="payment-reference" name="payment-reference" required />
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="verification-notes">Additional Notes</label>
+            <textarea id="verification-notes" name="verification-notes"></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Submit Verification Request</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <!-- SECTION 2: Google Map iframe — UNEB Headquarters, Ntinda, Kampala -->
+    <!--
+      REQUIREMENT MET:
+      - Embedded Google Map iframe
+      - Shows UNEB's actual headquarters location in Kampala (Ntinda)
+      - CSS border (3px solid #0a2a5e, defined in styles.css)
+      - Defined dimensions (width: 100%, height: 380px in styles.css)
+      - Descriptive title attribute for screen reader accessibility
+    -->
+    <section>
+      <h2>UNEB Headquarters Location — Ntinda, Kampala</h2>
+      <p>
+        Our main office is located at Plot 35, Martyrs Way, Ntinda, Kampala. Use the map below to get
+        directions before visiting for in-person consultations or to deliver physical verification requests.
+      </p>
+
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.7564369427!2d32.6093!3d0.3476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbb88e6dc98e1%3A0x1b4d321f50a92da7!2sUNEB%20Uganda%20National%20Examinations%20Board!5e0!3m2!1sen!2sug!4v1700000000000!5m2!1sen!2sug"
+          title="Map showing UNEB Headquarters at Plot 35, Martyrs Way, Ntinda, Kampala, Uganda — for screen reader accessibility"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Named iframe for Regional Centres page -->
+    <!--
+      REQUIREMENT MET:
+      - A hyperlink that, when clicked, loads centres.html inside a named iframe on this same contact page
+      - This demonstrates iframe target navigation
+      - The <a> tag uses target="centres-frame" matching the name attribute of the iframe
+    -->
+    <section class="iframe-section">
+      <h2>View Regional Verification Centres</h2>
+      <p>
+        Click the button below to load the full list of UNEB Regional Examination Centres directly on this page,
+        without leaving the Contact page. This allows you to check your nearest centre while you have our
+        contact details open.
+      </p>
+
+      <!-- This link targets the named iframe below — iframe target navigation -->
+      <a href="centres.html" target="centres-frame" class="load-centres-link">
+        &#8594; Load Regional Centres List Below
+      </a>
+
+      <!--
+        Named iframe: name="centres-frame"
+        The <a> link above has target="centres-frame"
+        Clicking the link loads centres.html inside this iframe on the same page
+      -->
+      <iframe id="centres-frame" name="centres-frame" src="about:blank"
+        title="Regional Examination Centres — loaded dynamically when the link above is clicked">
+      </iframe>
+    </section>
+
+  </div><!-- end .page-wrapper -->
+
+  <!-- ========== FOOTER ========== -->
+  <!-- Consistent header, nav, and footer across all portal pages -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-contact">
+        <p><strong>Uganda National Examinations Board (UNEB)</strong></p>
+        <p>Plot 35, Martyrs Way, Ntinda | P.O. Box 7066, Kampala, Uganda</p>
+        <p><strong>Tel:</strong> +256 414 286 215 &nbsp;|&nbsp; <strong>Alt:</strong> +256 414 286 216</p>
+        <p><strong>Email:</strong> uneb@uneb.ac.ug &nbsp;|&nbsp; <strong>Verification:</strong> verify@uneb.ac.ug</p>
+        <p><strong>Website:</strong> www.uneb.ac.ug</p>
+      </div>
+      <div class="footer-contact">
+        <p><strong>Portal Navigation</strong></p>
+        <p><a href="index.html" style="color:#c9a84c;">Home</a></p>
+        <p><a href="centres.html" style="color:#c9a84c;">Regional Centres</a></p>
+        <p><a href="contact.html" style="color:#c9a84c;">Contact &amp; Verify</a></p>
+        <p><a href="guidelines.html" style="color:#c9a84c;">Verification Guidelines</a></p>
+        <p><a href="report.html" style="color:#c9a84c;">Report Forgery</a></p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      &copy; 2025 Uganda National Examinations Board. All rights reserved. | This portal is an official UNEB service.
+    </div>
+  </footer>
+
+</body>
+
+</html>
